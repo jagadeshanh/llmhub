@@ -7,8 +7,7 @@
         "newtab": "popup.html"
     },
     "permissions": [
-        "activeTab",
-        "new_tab_page"
+        "activeTab"
     ],
     "host_permissions": [
         "<all_urls>"

@@ -1,6 +1,25 @@
-[LLM Hub - Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/llm-hub/mpljmgofnlalejidafelipngilblkfaf)
+## Installation
+
+### Microsoft Edge
+[Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/llm-hub/mpljmgofnlalejidafelipngilblkfaf)
+
+### Google Chrome
+**Manual Installation** (until Chrome Web Store listing is available):
+1. Download or clone this repository
+2. Open Chrome and navigate to `chrome://extensions/`
+3. Enable "Developer mode" in the top right corner
+4. Click "Load unpacked" and select the extension directory
+5. LLM Hub will now replace your new tab page
+
+**Chrome Web Store**: Coming soon
+
+## About
 
 LLM Hub is a versatile browser extension that serves as your gateway to the world of Large Language Models (LLMs). This innovative tool transforms your new tab page into a powerful interface for interacting with a diverse array of AI language models. Whether you're a developer, researcher, or AI enthusiast, LLM Hub provides seamless access to multiple LLMs, allowing you to explore, compare, and leverage their capabilities directly from your browser. With its user-friendly interface and comprehensive connectivity, LLM Hub streamlines your AI interactions, making it easier than ever to harness the power of advanced language models for various tasks, from content creation to complex problem-solving. Elevate your browsing experience with LLM Hub – your all-in-one platform for AI language model exploration.
+
+## Browser Compatibility
+
+LLM Hub is compatible with both Microsoft Edge and Google Chrome, utilizing Manifest V3 for modern browser extension standards.
 
 Privacy Policy for LLM Hub
 
@@ -8,7 +27,7 @@ Effective Date: 2024-08-12
 
 1. Introduction
 
-LLM Hub ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our LLM Hub browser extension for Microsoft Edge.
+LLM Hub ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our LLM Hub browser extension for Microsoft Edge and Google Chrome.
 
 2. Information We Collect
 
