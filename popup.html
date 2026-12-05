@@ -1,178 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LLM HUB</title>
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            background-color: #0d0c22;
-            font-family: Arial, sans-serif;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 600px;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            grid-gap: 20px;
-        }
-
-        .grid-item {
-            background-color: #7b7bff;
-            border-radius: 8px;
-            padding: 20px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .grid-item h3 {
-            margin: 0 0 10px 0;
-            font-size: 18px;
-            text-align: center;
-            color: #000000;
-        }
-
-        .grid-item a {
-            color: #000000;
-            text-decoration: none;
-            font-size: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: color 0.3s ease;
-        }
-
-        .grid-item a:hover {
-            color: #00ff00;
-        }
-
-        .outgoing-icon {
-            width: 16px;
-            height: 16px;
-            margin-left: 5px;
-            fill: currentColor;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LLM Hub: AI Tools &amp; Prompt Library</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
-
 <body>
-    <div class="container">
-        <div class="grid">
-            <div class="grid-item">
-                <h3>OpenAI</h3>
-                <a href="https://chat.openai.com" target="_blank">
-                    ChatGPT
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-            <div class="grid-item">
-                <h3>Anthropic</h3>
-                <a href="https://claude.ai/new" target="_blank">
-                    Claude
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-            <div class="grid-item">
-                <h3>Cohere</h3>
-                <a href="https://coral.cohere.com" target="_blank">
-                    Cohere
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-            <div class="grid-item">
-                <h3>Google</h3>
-                <a href="https://gemini.google.com/app" target="_blank">
-                    Gemini
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-            <div class="grid-item">
-                <h3>Meta</h3>
-                <a href="https://www.meta.ai" target="_blank">
-                    Meta AI
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-            <div class="grid-item">
-                <h3>Mistral AI</h3>
-                <a href="https://chat.mistral.ai" target="_blank">
-                    Mistral
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-            <div class="grid-item">
-                <h3>Microsoft</h3>
-                <a href="https://copilot.microsoft.com" target="_blank">
-                    Copilot
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-            <div class="grid-item">
-                <h3>Reka</h3>
-                <a href="https://chat.reka.ai/chat" target="_blank">
-                    Reka
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-            <div class="grid-item">
-                <h3>Perplexity AI</h3>
-                <a href="https://www.perplexity.ai" target="_blank">
-                    Perplexity
-                    <svg class="outgoing-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                        <path d="M0 0h24v24H0V0z" fill="none" />
-                        <path
-                            d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" />
-                    </svg>
-                </a>
-            </div>
-        </div>
-    </div>
-</body>
-
-</html>
+  <main class="shell">
+    <header class="header"><div><div class="brand"><span class="brand-mark">✳</span> LLM HUB <span class="badge">YOUR AI LAUNCHPAD</span></div><h1>What will you create today<span class="accent">?</span></h1><p>Find your tools. Pick up where your ideas left off.</p></div><button id="theme" class="theme-button" type="button" aria-label="Toggle color theme">◐ <span>Theme</span></button></header>
+    <section class="search-section" aria-label="Search">
+      <label class="sr-only" for="search">Search tools and prompts</label><div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search tools and prompts..." autocomplete="off" aria-controls="tools prompts"><kbd>↑</kbd><kbd>↓</kbd><kbd>↵</kbd></div><p class="hint">Search by tool, category, prompt, or tag <span>·</span> Use ↑ ↓ and Enter to open a tool</p>
+    </section>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <section><div class="section-heading"><div><span class="eyebrow">01 / YOUR SHORTCUTS</span><h2>Pinned tools</h2><p>Your favorites, right where you need them.</p></div></div><div id="pinned" class="pin-grid"></div></section>
+    <section><div class="section-heading"><div><span class="eyebrow">02 / EXPLORE</span><h2>All tools <span id="tool-count" class="count"></span></h2><p>Find the right AI for the task at hand.</p></div><button id="add-tool" class="button secondary" type="button">+ Add tool</button></div><div id="tools" class="tool-groups"></div></section>
+    <section><div class="section-heading"><div><span class="eyebrow">03 / YOUR LIBRARY</span><h2>Saved prompts <span id="prompt-count" class="count"></span></h2><p>Good ideas are worth using again.</p></div><button id="add-prompt" class="button primary" type="button">+ New prompt</button></div><div id="prompts" class="prompt-grid"></div></section>
+    <footer>LLM HUB <span>✳</span> Made for your next great idea. <span class="privacy">Your data stays on this device.</span></footer>
+  </main>
+  <dialog id="tool-dialog"><form id="tool-form"><div class="dialog-heading"><h2>Custom tool</h2><button type="button" class="icon-button close" aria-label="Close">×</button></div><input name="id" type="hidden"><label>Name<input name="name" required maxlength="80"></label><label>Category<input name="category" required maxlength="80" placeholder="e.g. Writing"></label><label>HTTPS URL<input name="url" type="url" required placeholder="https://example.com"></label><p class="form-error" role="alert"></p><div class="dialog-actions"><button type="button" class="button secondary close">Cancel</button><button class="button primary">Save tool</button></div></form></dialog>
+  <dialog id="prompt-dialog"><form id="prompt-form"><div class="dialog-heading"><h2>Prompt</h2><button type="button" class="icon-button close" aria-label="Close">×</button></div><input name="id" type="hidden"><label>Title<input name="title" required maxlength="120"></label><label>Prompt<textarea name="body" required rows="8"></textarea></label><label>Tags <span class="muted">(comma separated, optional)</span><input name="tags" placeholder="coding, writing"></label><p class="form-error" role="alert"></p><div class="dialog-actions"><button type="button" class="button secondary close">Cancel</button><button class="button primary">Save prompt</button></div></form></dialog>
+  <dialog id="copy-dialog"><div class="dialog-heading"><h2>Copy &amp; open</h2><button type="button" class="icon-button close" aria-label="Close">×</button></div><p>Choose a tool. Copy your prompt, then paste it there.</p><label>AI tool<select id="copy-tool"></select></label><p id="copy-error" class="form-error" role="alert"></p><label>Prompt<textarea id="copy-body" rows="7" readonly></textarea></label><p class="hint">If copying fails, select the text above and copy it manually.</p><div class="dialog-actions"><button type="button" class="button secondary close">Cancel</button><button id="copy-open" class="button primary" type="button">Copy &amp; open ↗</button></div></dialog>
+</body></html>
