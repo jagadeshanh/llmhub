@@ -6,6 +6,8 @@ LLM Hub is a new tab extension for finding AI tools, organizing favorites, and s
 
 Install [LLM Hub from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/llm-hub-ai-tools-promp/mpljmgofnlalejidafelipngilblkfaf).
 
+Chrome Web Store: coming soon.
+
 ## Light and dark themes
 
 **Light theme**
