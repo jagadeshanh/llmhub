@@ -2,6 +2,20 @@
 
 LLM Hub is a new tab extension for finding AI tools, organizing favorites, and saving reusable prompts. Browse ChatGPT, Claude, Gemini, AI coding tools, voice generators, and video tools from one searchable launchpad. Search, copy a prompt, and open a tool ready to paste it. The extension does not send prompts to providers or submit them automatically.
 
+## Light and dark themes
+
+**Light theme**
+
+![LLM Hub in light theme](llm_hub_light.png)
+
+**Dark theme**
+
+![LLM Hub in dark theme](llm_hub_dark.html.png)
+
+## Install
+
+Install [LLM Hub from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/llm-hub-ai-tools-promp/mpljmgofnlalejidafelipngilblkfaf).
+
 ## Explore AI tools by category
 
 - **Frontier AI:** ChatGPT, Claude, Gemini, Mistral, Meta AI, and Microsoft Copilot.
@@ -12,13 +26,19 @@ LLM Hub is a new tab extension for finding AI tools, organizing favorites, and s
 
 Some tools appear in multiple categories. Cursor and Google Antigravity links open their official websites; their editors may require a separate installation. Access, features, and pricing are controlled by each provider. LLM Hub is an independent directory and is not affiliated with or sponsored by the listed providers.
 
-## Features
+## What you can do
 
-- Search tool names and categories, or prompt titles, bodies, and tags. In the search box, use Up/Down to select a matching tool, Enter to open it, and Escape to clear or leave search. Prompt actions are available on each prompt card. Links open in a new tab.
-- Pin and reorder favorite tools; add, edit, and remove your own HTTPS links.
-- Create, edit, search, and delete prompts. Copy a prompt or choose a tool with **Copy & open**. If clipboard access fails, the prompt remains selectable for manual copying.
-- Three editable starter prompts are created once. Light and dark themes, keyboard focus indicators, and responsive layouts are included.
-- Search and editing work offline. Provider websites require an internet connection and may require their own accounts.
+Open a new tab after installing LLM Hub to use your AI launchpad:
+
+- **Find and open AI tools:** Browse categories or search by tool name or category. Links open in a new tab.
+- **Add your own links:** Save any HTTPS link with a name and category. Edit or remove your custom tools whenever you like.
+- **Keep favorites close:** Pin your frequently used tools and reorder them to suit your workflow.
+- **Build a prompt library:** Create prompts with a title, text, and optional tags. Edit, search, or delete them as your needs change. Three editable starter prompts help you get started.
+- **Use a saved prompt:** Copy it directly, or choose **Copy & open** to copy it and open an AI tool. Paste the prompt into the tool yourself. If copying fails, you can select the text and copy it manually.
+- **Choose your theme:** Switch between light and dark using the Theme button. The layout adapts to different screen sizes.
+- **Navigate with your keyboard:** In search, use Up and Down to select a matching tool, Enter to open it, and Escape to clear or leave search. Prompt actions are available on each prompt card.
+
+Your links, prompts, pins, and theme are saved locally on your device. Searching and editing work offline; opening provider websites requires an internet connection and may require an account.
 
 ## Install unpacked
 
