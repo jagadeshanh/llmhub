@@ -1,0 +1,24 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const source = fs.readFileSync('app.js', 'utf8');
+const prefix = source.slice(0, source.indexOf('function element('));
+const values = new Map([['unrelated-preference', 'keep me']]);
+const storage = {getItem:key=>values.has(key)?values.get(key):null, setItem:(key,value)=>values.set(key,value)};
+const context = vm.createContext({localStorage:storage,navigator:{locks:{request:async (_name, fn)=>fn()}},structuredClone,document:{getElementById:()=>({})}});
+vm.runInContext(prefix + '\nthis.readData=read; this.update=change; this.getState=()=>state;',context);
+context.render = () => {};
+(async()=>{
+  assert.equal(context.readData().prompts.length,3);
+  await context.update(()=>{});
+  await context.update(s=>{s.prompts.shift();s.customTools.push({id:'custom-1',name:'Example',category:'Test',url:'https://example.com/'});s.pins.push('custom-1');});
+  await context.update(()=>{});
+  const result=context.readData();
+  assert.equal(result.prompts.length,2, 'deleted starters must not return');
+  assert.equal(result.customTools[0].name,'Example');
+  assert.ok(result.pins.includes('custom-1'));
+  assert.equal(values.get('unrelated-preference'),'keep me');
+  values.set('llmhub.v2', '{bad json');
+  assert.throws(()=>context.readData());
+  console.log('Storage initialization, retry, preservation, and invalid-data checks passed.');
+})().catch(error=>{console.error(error);process.exitCode=1;});
