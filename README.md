@@ -1,12 +1,14 @@
 # LLM Hub: AI Tools & Prompt Library for Chrome and Edge
 
+<a href="https://www.producthunt.com/products/llmhub-2?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-llmhub-3" target="_blank" rel="noopener noreferrer"><img alt="llmhub - Find AI tools and save reusable prompts in every new tab. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1345088&amp;theme=light&amp;t=1796569079252"></a>
+
 LLM Hub is a new tab extension for finding AI tools, organizing favorites, and saving reusable prompts. Browse ChatGPT, Claude, Gemini, AI coding tools, voice generators, and video tools from one searchable launchpad. Search, copy a prompt, and open a tool ready to paste it. The extension does not send prompts to providers or submit them automatically.
 
 ## Install
 
 Install [LLM Hub from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/llm-hub-ai-tools-promp/mpljmgofnlalejidafelipngilblkfaf).
 
-Chrome Web Store: coming soon.
+Install [LLM Hub from the Chrome Web Store](https://chromewebstore.google.com/detail/llm-hub-ai-tools-prompt-l/glaadblkicebjnmphjfhmbcjjkecidgd?authuser=0&hl=en-GB).
 
 ## Light and dark themes
 
